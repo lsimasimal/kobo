@@ -1,0 +1,10 @@
+このアプリで使っている他の人の作品
+=====================================
+
+■ Zen Maru Gothic（フォント）
+  Copyright 2021 The Zen Project Authors (https://github.com/googlefonts/zen-marugothic)
+  ライセンス：SIL Open Font License 1.1
+  使う文字だけに減らして（サブセット化して）index.html に埋め込んでいます。
+  ライセンス全文：OFL.txt
+
+漢字の組み合わせデータ・読み・部首の絵は、このアプリのために作ったものです。
